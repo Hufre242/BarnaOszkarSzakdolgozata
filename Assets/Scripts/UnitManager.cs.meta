@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc2e90e783cd95d98ac90daef3c9fd5d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - unitPrefab: {fileID: 3500978511329573618, guid: e0e86a92de9ef7d6c95e0e178a3c9e72, type: 3}
+  - scoutSprite: {fileID: 4260027709148295044, guid: 411da63919795ccb197b6096b288b830, type: 3}
+  - warriorSprite: {fileID: 4770132521631254981, guid: 4bd2aca967969dfa19d8931b1cdb2473, type: 3}
+  - settlerSprite: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
